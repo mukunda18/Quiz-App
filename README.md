@@ -1,4 +1,4 @@
-# Quiz Application - Development Report
+# Quiz Application
 
 ## 1. Objective
 The goal of this project was to create a functional quiz game where users can choose a category, answer questions, and see their final score.
